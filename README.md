@@ -1,54 +1,30 @@
 <img src="https://github.com/user-attachments/assets/9c638d77-7113-422e-b765-c34468c0f8cb" alt="Profile Banner" width="100%">
 
+# Hi, I'm Harish 👋
 
-# Hi, I'm Harish! 👋
+**Applied Data Science Student | Computer Science Graduate**
 
-I'm a **BSc Computer Science** student, graduating next month. I'm passionate about software development, AI, and web technologies. My primary programming language is **Python**, and I have experience in **HTML, CSS, and JavaScript**.
+Exploring data, building practical applications, and solving real-world problems through technology.
 
-## 🚀 About Me
+## About me
 
-- 🔥 Built **Lyra**, an AI voice assistant similar to JARVIS.
-- 🌍 Developing a **climate weather forecast** web application.
-- 💾 Setting up a **DIY NAS** for media streaming and backups.
-- 📜 Writing detailed **project documentation** for a **blood pressure monitoring system**.
+- Pursuing M.Sc. Applied Data Science at SRM Institute of Science and Technology (2025–2027).
+- B.Sc. Computer Science graduate.
+- Interested in data analytics, machine learning, and artificial intelligence.
+- Developing practical technical skills through hands-on projects.
+- Open to internships and entry-level opportunities.
 
-## 🛠️ Tech Stack
+## Technical interests
 
-- **Languages:** Python, HTML, CSS, JavaScript
-- **Databases:** SQL, MongoDB
-- **Tools & Frameworks:** Flask, Eel, Git, Lyra
-- **Other Interests:** AI, cloud computing, automation
+- **Programming and data:** Python, SQL, Pandas, NumPy
+- **Focus areas:** Data analytics, machine learning, and AI
+- **Version control:** Git and GitHub
 
-## 📌 Projects
+## Featured project
 
-- **Lyra - AI Voice Assistant** 🤖\
-  A smart voice assistant that understands and executes voice commands with multi-language support.
+- [**Lyra**](https://github.com/harishd-dev/Lyra) — AI assistant application.
 
-  - [Lyra Repository](https://github.com/Harish-D25/Lyra) Currently in Private
+## Connect with me
 
-- **Weather Forecast Web App** 🌤️\
-  A web-based climate forecasting tool providing real-time and historical weather data.
-
-  - [Project Repository](https://github.com/your-username/weather-forecast)
-
-- **DIY NAS Setup** 🖥️\
-  Building a network-attached storage system for remote file access and media streaming.
-
-  - [Setup Guide](https://github.com/your-username/diy-nas)
- 
-- **Crypto Dashboard**
-  📊A cryptocurrency tracking dashboard built using React and Tailwind CSS for real-time price updates and market insights.
-
-  - [Project Repository](https://github.com/Harish-D25/Crypto_Dashbord)
-
-- **Blood Pressure Monitoring System** 💓\
-  A software project for tracking and analyzing blood pressure data, with detailed project documentation.
-
-  - [Project Repository](https://github.com/Harish-D25/Blood-Pressure-Monitoring-System)
-
-## 📫 Connect with Me
-
-- 🔗 [Instagram](https://www.instagram.com/harish_ps_official?igsh=MW9ha3h4dGUxODI3Nw==)
-- 🔗 [LinkedIn](https://www.linkedin.com/in/harish-d-046311296/)
-
-Let's build something awesome together! 🚀
+- [LinkedIn](https://www.linkedin.com/in/harishd-dev/)
+- [GitHub](https://github.com/harishd-dev)
