@@ -22,7 +22,7 @@ Exploring data, building practical applications, and solving real-world problems
 
 ## Featured project
 
-- [**Lyra**](https://github.com/harishd-dev/Lyra) — AI assistant application.
+- [**Lyra**](https://github.com/harishd-dev/lyra-popup) — AI assistant application.
 
 ## Connect with me
 
